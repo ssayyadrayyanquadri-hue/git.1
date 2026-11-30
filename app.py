@@ -77,7 +77,16 @@ def index():
 def success():
     return render_template("success.html")
 
-
+@app.route("/submittodoitem", methods=["POST"])
+def submit_todo_item():
+    item_name = request.form.get("itemName")
+    item_description = request.form.get("itemDescription")
+    if collection is not None:
+        collection.insert_one({
+            "itemName": item_name,
+            "itemDescription": item_description
+        })
+    return "To-Do item submitted successfully!", 201
 if __name__ == "__main__":
     app.run(debug=True)
     
