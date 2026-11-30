@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "role": "Backend Developer"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "role": "Database Administrator"
+  }
+]
